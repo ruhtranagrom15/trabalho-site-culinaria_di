@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossa Equipe - Sabor & Arte</title>
+   <link href="./vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-utensils"></i> Sabor & Arte
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#sobre">O Restaurante</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cardapio.html">Cardápio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="equipe.html">Nossos Chefs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#contato">Reservas & Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-dark text-white text-center py-5 mt-5" style="background-image: url('https://images.unsplash.com/photo-1556910103-1c02745a30bf?auto=format&fit=crop&w=1920&q=60'); background-size: cover; background-blend-mode: overlay;">
+        <div class="container">
+            <h1 class="display-4">Mestres da Culinária</h1>
+            <p class="lead">Conheça quem faz a mágica acontecer na cozinha.</p>
+        </div>
+    </header>
+
+    <section class="container my-5">
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-4 text-center">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <img src="./img/chefpierre.jpg" class="rounded-circle mb-3 shadow" width="160" height="160" style="object-fit: cover;" alt="Chef Principal">
+                        <h4 class="card-title">Chef Pierre Blanc</h4>
+                        <h6 class="text-danger">Chef Executivo</h6>
+                        <p class="card-text text-muted">Formado na Le Cordon Bleu, com 15 anos de experiência em Paris e São Paulo.</p>
+                        <div class="social-icons">
+                            <a href="#" class="text-dark"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 text-center">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <img src="./img/souls chef.jpg" class="rounded-circle mb-3 shadow" width="160" height="160" style="object-fit: cover;" alt="Sous Chef">
+                        <h4 class="card-title">Helena Costa</h4>
+                        <h6 class="text-danger">Sous Chef</h6>
+                        <p class="card-text text-muted">Especialista em culinária regional brasileira e assados.</p>
+                        <div class="social-icons">
+                            <a href="#" class="text-dark"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 text-center">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <img src="./img/desenvolvedor.jfif" class="rounded-circle mb-3 shadow" width="160" height="160" alt="Você">
+                        <h4 class="card-title">Jorge Silva</h4>
+                        <h6 class="text-danger">Desenvolvedor Web</h6>
+                        <p class="card-text text-muted">Responsável por trazer a experiência do restaurante para o mundo digital.</p>
+                        <div class="social-icons">
+                            <a href="#" class="text-dark"><i class="fab fa-github"></i></a>
+                            <a href="#" class="text-dark"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-secondary py-4 text-center">
+        <div class="container">
+            <p class="mb-0">© 2025 Sabor & Arte. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+     <script src="./vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

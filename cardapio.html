@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Completo - Sabor & Arte</title>
+    <link href="./vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fas fa-utensils"></i> Sabor & Arte</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">O Restaurante</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="cardapio.html">Cardápio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="equipe.html">Nossos Chefes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reservas.html">Reservas & Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-dark text-white text-center py-5 mt-5">
+        <div class="container">
+            <h1>Nosso Menu</h1>
+            <p class="lead">Uma seleção de sabores inesquecíveis.</p>
+        </div>
+    </header>
+
+    <section class="container my-5">
+        <ul class="nav nav-pills justify-content-center mb-5" id="pills-tab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active rounded-pill" id="pills-entradas-tab" data-bs-toggle="pill" data-bs-target="#pills-entradas" type="button" role="tab">Entradas</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link rounded-pill" id="pills-principais-tab" data-bs-toggle="pill" data-bs-target="#pills-principais" type="button" role="tab">Pratos Principais</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link rounded-pill" id="pills-sobremesas-tab" data-bs-toggle="pill" data-bs-target="#pills-sobremesas" type="button" role="tab">Sobremesas</button>
+            </li>
+        </ul>
+
+        <div class="tab-content" id="pills-tabContent">
+            
+            <div class="tab-pane fade show active" id="pills-entradas" role="tabpanel">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-center mb-4 border-bottom pb-3">
+                            <img src="./img/bruschetta.jpg" class="rounded-circle me-3" alt="Salada" width="100" height="100">
+                            <div class="w-100">
+                                <div class="d-flex justify-content-between">
+                                    <h5 class="mb-0">Bruschetta Clássica</h5>
+                                    <span class="text-primary fw-bold">R$ 28</span>
+                                </div>
+                                <small class="text-muted">Tomates frescos, manjericão e azeite de oliva.</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-center mb-4 border-bottom pb-3">
+                            <img src="./img/carpaccio.jpg" class="rounded-circle me-3" alt="Carpaccio" width="100" height="100">
+                            <div class="w-100">
+                                <div class="d-flex justify-content-between">
+                                    <h5 class="mb-0">Carpaccio de Filé</h5>
+                                    <span class="text-primary fw-bold">R$ 42</span>
+                                </div>
+                                <small class="text-muted">Lâminas de carne, alcaparras e parmesão.</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="pills-principais" role="tabpanel">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <img src="./img/risoto.jpg" class="card-img-top" style="height: 200px; object-fit: cover;">
+                            <div class="card-body">
+                                <h5>Risoto de Camarão</h5>
+                                <p class="text-muted">Arroz arbóreo, limão siciliano e camarões rosa.</p>
+                                <span class="badge bg-primary fs-6">R$ 78,00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <img src="./img/steakaupoivre.png" class="card-img-top" style="height: 200px; object-fit: cover;">
+                            <div class="card-body">
+                                <h5>Steak au Poivre</h5>
+                                <p class="text-muted">Filé mignon com molho de pimenta verde e batatas.</p>
+                                <span class="badge bg-primary fs-6">R$ 95,00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <img src="./img/salmao.jpg" class="card-img-top" style="height: 200px; object-fit: cover;">
+                            <div class="card-body">
+                                <h5>Salmão Grelhado</h5>
+                                <p class="text-muted">Salmão grelhado com legumes.</p>
+                                <span class="badge bg-primary fs-6">R$ 82,00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="pills-sobremesas" role="tabpanel">
+                <div class="row text-center">
+                    <div class="col-md-4 offset-md-4">
+                        <div class="card border-0">
+                            <img src="./img/tiramisu.jfif" class="rounded mb-3 img-fluid">
+                            <h4>Tiramisu Autêntico</h4>
+                            <p>O clássico italiano com mascarpone.</p>
+                            <h5 class="text-primary">R$ 35,00</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <p class="mb-0">© 2025 Sabor & Arte. Todos os direitos reservados.</p>
+    </footer>
+
+     <script src="./vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
